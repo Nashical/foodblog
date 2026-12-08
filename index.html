@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodblog</title>
+  <meta name="description" content="A cozy food blog with recipes, kitchen tips, and food photography.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">🍳 Foodblog</a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#recipes" class="nav-link">Recipes</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle menu</span>
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Simple recipes, honest food.</h1>
+        <p class="hero-sub">Weekly recipes, seasonal picks, and no-nonsense kitchen advice.</p>
+        <a href="#recipes" class="btn">Browse recipes</a>
+      </div>
+    </section>
+
+    <section id="recipes" class="section">
+      <div class="container">
+        <h2 class="section-title">Latest recipes</h2>
+        <div class="card-grid" id="recipe-grid">
+          <article class="card">
+            <div class="card-img" data-emoji="🍝" aria-hidden="true"></div>
+            <div class="card-body">
+              <span class="tag">Pasta</span>
+              <h3>One-Pan Tomato Rigatoni</h3>
+              <p>Silky tomatoes, garlic, and a shower of parm — 25 minutes, one pan.</p>
+              <a href="recipe.html?title=One-Pan Tomato Rigatoni" class="card-link">Read recipe →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img" data-emoji="🥘" aria-hidden="true"></div>
+            <div class="card-body">
+              <span class="tag">Dinner</span>
+              <h3>Smoky Chickpea Curry</h3>
+              <p>Creamy, smoky, and pantry-friendly. Serves four (or six, honestly).</p>
+              <a href="recipe.html?title=Smoky Chickpea Curry" class="card-link">Read recipe →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img" data-emoji="🥞" aria-hidden="true"></div>
+            <div class="card-body">
+              <span class="tag">Breakfast</span>
+              <h3>Brown-Butter Pancakes</h3>
+              <p>Fluffy stacks with a deep, nutty brown-butter glaze.</p>
+              <a href="recipe.html?title=Brown-Butter Pancakes" class="card-link">Read recipe →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img" data-emoji="🥗" aria-hidden="true"></div>
+            <div class="card-body">
+              <span class="tag">Salad</span>
+              <h3>Charred Corn &amp; Halloumi</h3>
+              <p>Sweet, smoky, salty — the summer plate that never misses.</p>
+              <a href="recipe.html?title=Charred Corn and Halloumi" class="card-link">Read recipe →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container newsletter">
+        <h2 class="section-title">One email a week</h2>
+        <p>New recipes and kitchen notes, no spam. Unsubscribe any time.</p>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <label class="sr-only" for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <button type="submit" class="btn">Subscribe</button>
+        </form>
+        <p class="form-status" id="form-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Foodblog. Made with 🧡 and butter.</p>
+      <nav aria-label="Footer">
+        <a href="about.html">About</a> · <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
